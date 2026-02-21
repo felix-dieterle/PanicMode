@@ -178,19 +178,6 @@
             </intent-filter>
         </receiver>
         
-        <!-- Emergency widget -->
-        <receiver
-            android:name=".widget.EmergencyWidget"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="com.fourpeople.adhoc.WIDGET_UPDATE" />
-            </intent-filter>
-            <meta-data
-                android:name="android.appwidget.provider"
-                android:resource="@xml/emergency_widget_info" />
-        </receiver>
-        
         <!-- Panic widget -->
         <receiver
             android:name=".widget.PanicWidget"
