@@ -23,26 +23,16 @@ class SettingsActivityTest {
     )
 
     @Test
-    fun testStandbyMonitoringSwitchDisplayed() {
-        // Verify standby monitoring switch is present
-        onView(withId(R.id.standbyMonitoringSwitch))
+    fun testPanicWarningTypeGroupDisplayed() {
+        // Verify panic mode warning type options are present
+        onView(withId(R.id.panicWarningTypeGroup))
             .check(matches(isDisplayed()))
     }
 
     @Test
-    fun testAutoActivationSwitchDisplayed() {
-        // Verify auto-activation switch is present
-        onView(withId(R.id.autoActivationSwitch))
-            .check(matches(isDisplayed()))
-    }
-
-    @Test
-    fun testSettingsLabelsDisplayed() {
-        // Verify setting labels are visible
-        onView(withId(R.id.standbyMonitoringLabel))
-            .check(matches(isDisplayed()))
-        
-        onView(withId(R.id.autoActivationLabel))
+    fun testPanicAutoDataSwitchDisplayed() {
+        // Verify panic auto-data switch is present
+        onView(withId(R.id.panicAutoDataSwitch))
             .check(matches(isDisplayed()))
     }
 }
