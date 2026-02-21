@@ -52,10 +52,6 @@ class MainActivity : AppCompatActivity() {
         LogManager.logInfo("MainActivity", "Application started")
 
         setupUI()
-
-        // Request all permissions on startup to ensure they're available
-        // for critical services (panic mode, etc.)
-        requestPermissionsOnStartup()
     }
 
     override fun onResume() {
@@ -88,13 +84,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         updatePanicModeUI()
-    }
-
-    private fun requestPermissionsOnStartup() {
-        if (checkPermissions()) {
-            return
-        }
-        requestPermissions()
     }
 
     private fun checkPermissions(): Boolean {
