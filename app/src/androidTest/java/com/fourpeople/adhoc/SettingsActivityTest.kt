@@ -18,7 +18,7 @@ import org.junit.runner.RunWith
 class SettingsActivityTest {
 
     @get:Rule
-    val activityRule = ActivityScenarioRule(
+    val activityRule = ActivityScenarioRule<SettingsActivity>(
         Intent(ApplicationProvider.getApplicationContext(), SettingsActivity::class.java)
     )
 
